@@ -11,7 +11,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource/alegreya-sans": "^6.0.1",
+    "@fontsource/cabin": "^6.0.1",
     "@fontsource/pirata-one": "^6.0.0",
     "preact": "^11.3.0"
   },
